@@ -1,0 +1,19 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-kit": {
+      "source": { "source": "github", "repo": "alcheny/claude-kit" }
+    }
+  },
+  "enabledPlugins": {
+    "diagram-design@claude-kit": true,
+    "humanizer@claude-kit": true,
+    "impeccable@claude-kit": true,
+    "hallmark@claude-kit": true,
+    "taste@claude-kit": true,
+    "ponytail@claude-kit": true,
+    "graphify@claude-kit": true,
+    "last30days@claude-kit": true,
+    "scrapling@claude-kit": true,
+    "rea@claude-kit": true
+  }
+}

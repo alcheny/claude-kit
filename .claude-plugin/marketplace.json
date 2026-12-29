@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "claude-kit",
+  "description": "A personal bundle of Claude plugins and skills, pinned to reviewed commits.",
+  "owner": {
+    "name": "alcheny",
+    "url": "https://github.com/alcheny"
+  },
+  "plugins": [
+    {
+      "name": "diagram-design",
+      "description": "Editorial diagrams as self-contained HTML and SVG, in your own brand.",
+      "homepage": "https://github.com/cathrynlavery/diagram-design",
+      "license": "MIT",
+      "category": "design",
+      "source": {
+        "source": "github",
+        "repo": "cathrynlavery/diagram-design",
+        "sha": "023cd7ad047b234c92ce11c769406301f55d9db1"
+      }
+    },
+    {
+      "name": "humanizer",
+      "description": "Rewrites AI-sounding prose so it reads like the writer.",
+      "homepage": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "category": "writing",
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer",
+        "sha": "897c4c2d4ba6af94e842382c0a1df9fea419e121"
+      }
+    },
+    {
+      "name": "impeccable",
+      "description": "Design commands, critique and audit, plus a rule-based detector for generic AI-looking frontends.",
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "category": "design",
+      "source": {
+        "source": "git-subdir",
+        "url": "pbakaus/impeccable",
+        "path": "plugin",
+        "sha": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048"
+      }
+    },
+    {
+      "name": "hallmark",
+      "description": "Page design skill with fifty themes and browser-checked quality gates.",
+      "homepage": "https://github.com/nutlope/hallmark",
+      "license": "MIT",
+      "category": "design",
+      "source": {
+        "source": "github",
+        "repo": "nutlope/hallmark",
+        "sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
+      }
+    },
+    {
+      "name": "taste",
+      "description": "Reverse-engineers a website's design taste into concrete tokens and reasons.",
+      "homepage": "https://github.com/senlindesign/taste-skill",
+      "category": "design",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "source": {
+        "source": "github",
+        "repo": "senlindesign/taste-skill",
+        "sha": "6dce223f2f5665d3636ca9a44ec3a7aa1322a9b8"
+      }
+    },
+    {
+      "name": "ponytail",
+      "description": "Makes the agent write only the code a task needs; adds review, audit and task-to-PR commands.",
+      "homepage": "https://github.com/DietrichGebert/ponytail",
+      "license": "MIT",
+      "category": "development",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail",
+        "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+      }
+    },
+    {
+      "name": "graphify",
+      "description": "Maps a codebase into a queryable knowledge graph. Needs the graphify CLI: uv tool install graphifyy.",
+      "homepage": "https://github.com/Graphify-Labs/graphify",
+      "license": "MIT OR Apache-2.0",
+      "category": "development",
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify",
+        "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560"
+      }
+    },
+    {
+      "name": "last30days",
+      "description": "Researches what people said about a topic in the last 30 days across Reddit, X, YouTube and more.",
+      "homepage": "https://github.com/mvanhorn/last30days-skill",
+      "license": "MIT",
+      "category": "research",
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill",
+        "sha": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+      }
+    },
+    {
+      "name": "scrapling",
+      "description": "Web scraping skill for the Scrapling library. Needs Python: pip install \"scrapling[ai]\".",
+      "homepage": "https://github.com/D4Vinci/Scrapling",
+      "license": "BSD-3-Clause",
+      "category": "research",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "source": {
+        "source": "git-subdir",
+        "url": "D4Vinci/Scrapling",
+        "path": "agent-skill",
+        "sha": "5ada7ab81b4e82423b78b95f71a716182730f8b8"
+      }
+    },
+    {
+      "name": "rea",
+      "description": "Reverse engineers apps and binaries for your agent. Installs from npm; setup can install Hopper or use Ghidra.",
+      "homepage": "https://github.com/morluto/rea",
+      "license": "MIT",
+      "category": "development",
+      "source": {
+        "source": "npm",
+        "package": "rea-agents",
+        "version": "7.1.0"
+      }
+    }
+  ]
+}
