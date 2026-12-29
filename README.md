@@ -1,6 +1,6 @@
 # claude-kit
 
-A personal Claude plugin marketplace: ten third-party plugins in one place, so any account or machine can add
+A personal Claude plugin marketplace: twelve third-party plugins in one place, so any account or machine can add
 them with a single step. Each plugin stays in its author's repository; this repo only lists them, pinned to the
 commit (or npm version) that was reviewed and test-installed.
 
@@ -37,9 +37,11 @@ put it in that project's `.claude/settings.json`. Remove any line in `enabledPlu
 | [last30days](https://github.com/mvanhorn/last30days-skill) | Recent Reddit, X, YouTube and more on a topic | API keys for some sources | ~40 |
 | [scrapling](https://github.com/D4Vinci/Scrapling) | Web scraping with the Scrapling library | `pip install "scrapling[ai]"` | ~150 |
 | [rea](https://github.com/morluto/rea) | Reverse engineering of apps and binaries | Node.js; Ghidra or Hopper for native code | ~170 |
+| [find-skills](https://github.com/vercel-labs/skills) | Finds and installs agent skills from the open skills ecosystem | Node.js, for `npx skills` | ~60 |
+| [serenity-aleabitoreddit](https://github.com/yan-labs/serenity-aleabitoreddit) | AI and semiconductor supply-chain lens for stock ideas | None | ~180 |
 
 "Always-on cost" is what each plugin adds to every session's context before it is used, as reported by
-`claude plugin details`. All ten together add about 3,100 tokens. Install only the ones you use.
+`claude plugin details`. All twelve together add about 3,300 tokens. Install only the ones you use.
 
 ## Before you enable them
 
@@ -49,6 +51,10 @@ put it in that project's `.claude/settings.json`. Remove any line in `enabledPlu
   session events such as start, prompt submit, tool use or stop. graphify and rea also start an MCP server.
 - **Use them within their limits.** Scrapling can get past bot protection, which many sites' terms forbid. REA
   reverse engineers software; only analyse software you are allowed to.
+- **Two reach past their pin.** find-skills runs `npx skills`, which downloads the skills CLI and can install further
+  skills; it asks before installing. serenity-aleabitoreddit tells Claude to run `skills update` before each use,
+  which fetches its upstream's newest content rather than the reviewed commit. It is decision support, not
+  financial advice.
 - **Some overlap.** hallmark, impeccable and taste all do page design; expect them to compete if all three are on.
 
 ## How the listing works
@@ -57,12 +63,13 @@ put it in that project's `.claude/settings.json`. Remove any line in `enabledPlu
 
 - most use the author's GitHub repository, pinned to a commit `sha`
 - impeccable is a subfolder of its repository (`git-subdir`, path `plugin`)
-- taste and scrapling ship a skill but no plugin manifest, so their entries set `"strict": false` and the listing
-  supplies the manifest; scrapling points at its `agent-skill` folder
+- taste, scrapling, find-skills and serenity-aleabitoreddit ship a skill but no plugin manifest, so their entries
+  set `"strict": false` and the listing supplies the manifest; the last three point at a subfolder of their
+  repository
 - rea installs from npm, pinned to a version
 
-Nothing is copied here. taste has no license, so linking to it is the only option; the others are MIT, Apache-2.0
-or BSD-3-Clause.
+Nothing is copied here. taste and serenity-aleabitoreddit have no license, so linking to them is the only option;
+the others are MIT, Apache-2.0 or BSD-3-Clause.
 
 ## Keep it up to date
 
@@ -79,3 +86,6 @@ Commit and push the new pin. Accounts that added the marketplace pick it up on t
 
 On 2026-12-29, with Claude Code 2.1.358, every plugin installed from this listing into a clean config, and
 `claude plugin details` showed its skills loading. npm install scripts were disabled for that test.
+
+find-skills and serenity-aleabitoreddit were added on 2026-12-29 and checked the same way with Claude Code
+2.1.346.

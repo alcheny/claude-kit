@@ -135,6 +135,39 @@
         "package": "rea-agents",
         "version": "7.1.0"
       }
+    },
+    {
+      "name": "find-skills",
+      "description": "Finds and installs agent skills from the open skills ecosystem. Uses the skills CLI through npx.",
+      "homepage": "https://github.com/vercel-labs/skills",
+      "license": "MIT",
+      "category": "development",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "source": {
+        "source": "git-subdir",
+        "url": "vercel-labs/skills",
+        "path": "skills/find-skills",
+        "sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e"
+      }
+    },
+    {
+      "name": "serenity-aleabitoreddit",
+      "description": "Pressure-tests AI and semiconductor stock ideas with trader Serenity's supply-chain lens. Decision support only, not financial advice.",
+      "homepage": "https://github.com/yan-labs/serenity-aleabitoreddit",
+      "category": "research",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "source": {
+        "source": "git-subdir",
+        "url": "yan-labs/serenity-aleabitoreddit",
+        "path": "serenity-aleabitoreddit",
+        "sha": "1362ece968b037454e904dcc86acb62167beff82"
+      }
     }
   ]
 }

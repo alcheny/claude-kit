@@ -14,6 +14,8 @@
     "graphify@claude-kit": true,
     "last30days@claude-kit": true,
     "scrapling@claude-kit": true,
-    "rea@claude-kit": true
+    "rea@claude-kit": true,
+    "find-skills@claude-kit": true,
+    "serenity-aleabitoreddit@claude-kit": true
   }
 }
